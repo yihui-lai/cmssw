@@ -1,0 +1,13 @@
+<library file="*.cc" name="GeneratorInterfaceTrueMuoniumPlugins">
+  <use name="DataFormats/NanoAOD"/>
+  <use name="FWCore/Framework"/>
+  <use name="FWCore/MessageLogger"/>
+  <use name="FWCore/ParameterSet"/>
+  <use name="FWCore/ServiceRegistry"/>
+  <use name="FWCore/Utilities"/>
+  <use name="GeneratorInterface/TrueMuonium"/>
+  <use name="SimDataFormats/GeneratorProducts"/>
+  <use name="clhep"/>
+  <use name="hepmc"/>
+  <flags EDM_PLUGIN="1"/>
+</library>
