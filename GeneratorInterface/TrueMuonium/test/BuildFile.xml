@@ -1,0 +1,7 @@
+<bin name="testGeneratorInterfaceTrueMuoniumPhysics" file="testTrueMuoniumPhysics.cc">
+  <use name="FWCore/ParameterSet"/>
+  <use name="FWCore/Utilities"/>
+  <use name="GeneratorInterface/TrueMuonium"/>
+  <use name="catch2"/>
+</bin>
+<test name="testGeneratorInterfaceTrueMuoniumFilter" command="testTrueMuoniumFilter.sh"/>
